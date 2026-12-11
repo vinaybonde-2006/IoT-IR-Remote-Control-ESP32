@@ -29,12 +29,12 @@ The system is designed to control a Television, Air Conditioner and Fan using an
 
 ## Pin Connections
 
-|     Component   |ESP32GPIO|
-|-----------------|---------|
-| IR Receiver OUT | GPIO 15 |
-| TV Red LED      | GPIO 18 |
-| AC Green LED    | GPIO 19 |
-| Fan Blue LED    | GPIO 21 |
+|     Component   |ESP32 GPIO|
+|-----------------|----------|
+| IR Receiver OUT | GPIO 15  |
+| TV Red LED      | GPIO 18  |
+| AC Green LED    | GPIO 19  |
+| Fan Blue LED    | GPIO 21  |
 
 Each LED is connected in series with a 220Ω resistor.
 
