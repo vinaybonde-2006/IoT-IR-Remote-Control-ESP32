@@ -93,7 +93,7 @@ Direct smartphone access to the simulated ESP32 web server has not been demonstr
 ## Project Status
 Simulation completed and tested.
 
-Developed as an academic project in Electronics and Telecommunication Engineering.
+**Developed as an academic project in Electronics and Telecommunication Engineering.**
 Simulation completed and tested.
 
-**Developed as an academic project in Electronics and Telecommunication Engineering.**
+
